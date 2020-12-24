@@ -1,1 +1,1 @@
-# ## ### Welcome to the PythonFlaskProject_BI_Team wiki!
+Welcome to the PythonFlaskProject_BI_Team wiki!
